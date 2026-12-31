@@ -42,10 +42,17 @@
 
 ## 3. Déroulé minuté (60 min)
 
-### Temps 1 — Accueil & cadre sécurisant (`00 – 08 min`)
-- Règles : confidentialité, respect, **droit au silence**, **droit de faire une pause** hors de la salle.
-- Annonce avant projection : *« La vidéo dure 11 minutes, le ton est direct et parfois familier, avec quelques exemples un peu crus — on en discutera tranquillement juste après. »*
-- Brise-glace (2 min) : *« En un mot, qu'est-ce qui vous vient quand on dit "peur du rejet" ? »*
+### Temps 1 — Accueil, cadre, météo & pensées (`00 – 08 min` | 45 min : `00 – 05 min`)
+- **👋 1A. Accueil, horaire & annonce de la vidéo (`~2 min` | 45 min : `~1 min 30`) :**
+  - *Discours repère :* « Bonjour à toutes et à tous, merci d'être là. On se retrouve pour notre séance docu-débat de [60 / 45] minutes — nous terminerons à [heure exacte]. On va regarder une vidéo de 11 minutes d'un psychologue sur la peur du rejet. Son ton est direct et parfois familier, avec quelques exemples un peu crus — on prendra le temps d'en discuter tranquillement juste après. »
+  - *Repère animateur :* nommer l'heure exacte de fin et rassurer sur le ton de la capsule.
+- **🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min`) :**
+  - *Discours repère :* « Petit rappel rapide de nos repères : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total (« joker »), écouter c'est déjà participer ; (3) parole en “je” et non-jugement ; (4) pas de conseils médicaux entre nous ; et (5) droit de sortir souffler 2 minutes pendant la vidéo ou le débat si un passage vous remue. »
+- **🌤️ 1C. Météo intérieure — corps & émotions (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Avant de lancer la vidéo, un petit tour volontaire de météo intérieure : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+  - *Repère animateur :* repérer les participants fatigués (pour activer les 2 micro-pauses vidéo) ou tendus avant la projection.
+- **💭 1D. Météo des pensées & brise-glace du thème (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Et du côté des pensées en arrivant ici : plutôt tranquille, encombré, ou un peu en alerte ? … Et pour lancer notre thème en un mot avant de regarder la capsule : en un mot, qu'est-ce qui vous vient spontanément quand on dit "peur du rejet" ? »
 
 ### Temps 2 — Projection (`08 – 20 min`)
 - Projection continue (`0:00` à `11:39`). *(Variante groupe fatigué : 2 micro-pauses à `3:08` et `8:46`.)*

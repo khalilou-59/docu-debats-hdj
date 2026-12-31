@@ -43,10 +43,17 @@
 
 ## 3. Déroulé minuté (60 min)
 
-### Temps 1 — Accueil & cadre sécurisant (`00 – 08 min`)
-- Règles : confidentialité, non-jugement, **droit au silence**, **droit de faire une pause** hors de la salle.
-- Annonce avant projection : *« On va regarder 10 minutes d'une vidéo de 2017 sur l'affirmation de soi. Le ton est très familier — il y a pas mal de gros mots et quelques expressions un peu maladroites sur le ton de l'humour, mais les outils proposés sont très concrets. On coupera juste avant le générique de fin. »*
-- Brise-glace (2 min) : *« Pour vous, quelqu'un qui "s'affirme", ça ressemble plutôt à quelqu'un qui hausse le ton ou à quelqu'un qui reste calme ? »*
+### Temps 1 — Accueil, cadre, météo & pensées (`00 – 08 min` | 45 min : `00 – 05 min`)
+- **👋 1A. Accueil, horaire & annonce de la vidéo (`~2 min` | 45 min : `~1 min 30`) :**
+  - *Discours repère :* « Bonjour à toutes et à tous, merci d'être là. On se retrouve pour notre séance docu-débat de [60 / 45] minutes — nous terminerons à [heure exacte]. On va regarder 10 minutes d'une vidéo de 2017 sur l'affirmation de soi. Le ton est très familier, avec quelques gros mots et deux expressions un peu maladroites dites sur le ton de l'humour, mais les outils proposés sont très pratiques. On coupera juste avant le générique de fin. »
+  - *Repère animateur :* nommer l'heure exacte de fin et prévenir le registre familier + coupure à 10:02.
+- **🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min`) :**
+  - *Discours repère :* « Petit rappel rapide de nos repères : (1) confidentialité — ce qui se dit ici reste ici ; (2) droit au silence total (« joker »), écouter c'est déjà participer ; (3) parole en “je” et non-jugement ; (4) pas de conseils médicaux entre nous ; et (5) droit de sortir souffler 2 minutes pendant la vidéo ou le débat si un passage vous remue. »
+- **🌤️ 1C. Météo intérieure — corps & émotions (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Avant de lancer la vidéo, un petit tour volontaire de météo intérieure : comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+  - *Repère animateur :* repérer la fatigue ou une sensibilité particulière (ex. vécu de harcèlement) avant la projection.
+- **💭 1D. Météo des pensées & brise-glace du thème (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Et du côté des pensées aujourd'hui : plutôt posé, fatigué, ou la tête déjà bien occupée ? … Et pour lancer notre thème en un mot avant de regarder la capsule : pour vous, quelqu'un qui "s'affirme", ça évoque plutôt quelqu'un qui hausse le ton ou quelqu'un qui reste calme ? »
 
 ### Temps 2 — Projection (`08 – 19 min`)
 - Projection de `0:00` à **`10:02`** (arrêt avant la promo de fin). *(Variante groupe fatigué : micro-pause à `2:48` après la métaphore du jardin et à `6:24` avant la réponse aux critiques.)*

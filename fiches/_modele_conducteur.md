@@ -33,10 +33,15 @@
 
 ## 3. Déroulé minuté (60 min)
 
-### Temps 1 — Accueil & cadre sécurisant (`00 – 08 min`)
-- Règles : confidentialité, non-jugement, droit au silence, droit de sortir faire une pause.
-- Annonce courte avant lancement.
-- Brise-glace léger (1 mot).
+### Temps 1 — Accueil, cadre, météo & pensées (`00 – 08 min` | 45 min : `00 – 05 min`) *(OBLIGATOIRE EN 4 SOUS-ÉTAPES)*
+- **👋 1A. Accueil, horaire & annonce de la vidéo (`~2 min` | 45 min : `~1 min 30`) :**
+  - *Discours repère :* « Bonjour à toutes et à tous, merci d'être là. On se retrouve pour notre séance docu-débat de [60 / 45] minutes — nous terminerons à [heure exacte]. [Annonce courte : durée vidéo, ton, coupure éventuelle]. »
+- **🛡️ 1B. Rappel vivant du cadre sécurisant (`~2 min` | 45 min : `~1 min`) :**
+  - *Discours repère :* « Nos 5 repères : (1) confidentialité ; (2) droit au silence / joker ; (3) parole en “je” et non-jugement ; (4) pas de conseils médicaux entre nous ; (5) droit de sortir souffler 2 minutes pendant la vidéo ou le débat si un passage remue. »
+- **🌤️ 1C. Météo intérieure — corps & émotions (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Avant de lancer la vidéo, comment arrivez-vous là, maintenant, dans votre corps et votre humeur ? Soleil, éclaircies, nuages, brouillard, vent ou orage ? Un seul mot suffit, et le joker reste possible. »
+- **💭 1D. Météo des pensées & brise-glace du thème (`~2 min` | 45 min : `~1 min 15`) :**
+  - *Discours repère :* « Et du côté des pensées aujourd'hui : plutôt calme, chargé, en boucle ou un peu flou ? … Et pour lancer notre thème avant la vidéo : [brise-glace léger en 1 mot]. »
 
 ### Temps 2 — Projection (`08 – 20 min`)
 - Repères chrono discrets pour l'animateur :
